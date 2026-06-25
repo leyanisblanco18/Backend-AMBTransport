@@ -1,0 +1,15 @@
+# Gestión de revisión técnico-mecánica y mantenimiento del transporte público de buses en el AMB
+
+Bucaramanga cuenta con un sistema de transporte público en su área metropolitana conformada por los municipios de Bucaramanga, Floridablanca, Girón y Piedecuesta. Las rutas de este sistema se cubren entre el servicio de Metrolínea, unas 29 rutas aproximadamente, y diferentes empresas privadas contratadas por la alcaldía, cubriendo más de 50 rutas.
+
+El Metrolínea es el Sistema Integrado de Transporte Masivo (SITM) de Bucaramanga y su área metropolitana, el cual lleva operando desde el 2010, administrado principalmente por la alcaldía de Bucaramanga e involucra a las demás alcaldías del Área Metropolitana de Bucaramanga (AMB). 
+
+Empresas privadas como Unitransa, Cotrander, Transcolombia, Lusitania, Transgirón y TransPiecuesta operan actualmente para cubrir todas las rutas del AMB. Algunas de estas empresas empezaron entre la década de los 40 y los 60 del siglo XX, siendo desde ese momento hasta el día de hoy el transporte predilecto de la ciudad.
+
+## Problema
+
+El Metrolínea, luego de haber operado durante 13 años, se informó que sería liquidada en 2023. Sin embargo, esta liquidación se ha postergado sin una fecha concreta, haciendo que en 2025 Metrolínea acumuló una deuda por costos de operación cercana a $4.500 millones, siendo que la deuda total sobrepasa los $500.000 millones de pesos. A inicios de 2026 se integró una nueva flota de 12 buses con el fin de reforzar las rutas entre Bucaramanga y Piedecuesta. Sin embargo, la deuda total del SITME no hace más que crecer y no se encuentra una solución al sistema de transporte de esta área metropolitana.
+
+Aunque el estado de los buses antiguos del Metrolínea no es el mejor, el de los buses proporcionados para el transporte público de las empresas privadas (Unitransa, Cotrander, Transcolombia, Lusitania, Transgirón y TransPiecuesta) está en completo deterioro. En 2023 se reportó que más del 40% de los buses evaden la revisión técnico-mecánica. Asientos rotos, ventanas que no cierran correctamente o sistemas de llantas y frenos defectuosos son solo algunos de los muchos problemas de mantenimiento que presentan a día de hoy.
+
+Existe una clara falta de atención al mantenimiento técnico-mecánico en los buses. Las actividades como el mantenimiento preventivo y el correctivo recaen sobre las empresas de transporte terrestre automotor, de manera que deben regular las intervenciones que se les realizan a los vehículos. Mientras que los propietarios de los buses tienen la responsabilidad de cubrir los costos económicos de los repuestos o mano de obra realizados durante cualquier tipo de mantenimiento. Se aclara que la mayoría de los buses de las empresas privadas no les pertenecen, sino que hay un propietario asociado con la empresa para prestar el servicio de transporte público. Se observa que el compromiso del mantenimiento no se lleva por ninguna de las dos partes, hallando la causa del mal estado de este medio de transporte, y esto no solo genera la inconformidad de los usuarios, sino que también puede traer consecuencias legales como sanciones económicas.
