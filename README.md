@@ -1,4 +1,5 @@
-# Control de mantenimiento de transporte púnlico en el AMB - Backend
+# Control de mantenimiento de transporte público en el AMB - Backend
+Este repositorio contiene el backend del software de Gestión de mantenimiento de transporte público en el Área Metropolitana de Bucaramanga (AMB). Permite administrar la infromación de los buses, como registrar y programar mantenimientos preventivos, correctivos o revisiones técnico-mecánicas de los buses.
 
 ## Tecnologías
 - Node.js
@@ -7,6 +8,11 @@
 - Supabase
 
 ## Instalación
+```bash
+git clone https://github.com/leyanisblanco18/Backend-AMBTransport/tree/main
+cd backend
+npm install
+```
 
 ## Ejecución
 
@@ -19,4 +25,6 @@
 
 4. [Requerimientos](documentacion/04-requerimientos.md)
 
-5. [Referencias](documentacion/99-referencias.md)
+5. [Modelamiento de la base de datos](documentacion/05-modelamiento-bd.md)
+
+6. [Referencias](documentacion/99-referencias.md)

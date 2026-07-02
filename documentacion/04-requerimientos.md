@@ -50,11 +50,17 @@ Información de registro:
 - El registro de un bus puede registrarse parcialmente y luego completarse después
 - El registro permanecerá en un estado "Pendiente" hasta que se complete la información requerida
 
-*RF-002 Actualizar información del bus*
-*RF-003 Consultar buses*
-*RF-004 Registrar mantenimiento preventivo*
-*RF-005 Registrar mantenimiento correctivo*
-*RF-006 Registrar revisión técnico-mecánica*
-*RF-007 Consultar historial de intervenciones*
-*RF-008 Generar alertas de vencimiento*
-*RF-009 Consultar próximos mantenimientos*
+### *RF-002 Actualizar información del bus*
+
+### *RF-003 Consultar buses*
+
+### *RF-004 Registrar mantenimiento preventivo*
+
+### *RF-005 Registrar mantenimiento correctivo*
+
+### *RF-006 Registrar revisión técnico-mecánica*
+
+### *RF-007 Consultar historial de intervenciones*
+
+### *RF-008 Generar alertas de vencimiento*
+### *RF-009 Consultar próximos mantenimientos*
