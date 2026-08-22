@@ -1,9 +1,8 @@
-import {registrarBus as registrarBusRepository} from "./bus.repository";
+import {registrarBus as registrarBusRepository} from "./bus.repository.js";
 
 export const registrarBus = async (datosBus)=>{
     // Aquí se envían los datos del bus que vienen desde el controller al repositorio 
-    const resultado = await registrarBusRepository(datosBus); //llamamos a repository. 
-    return resultado;
+    // primero se comprueban todas las validaciones para pasarlo al repo
 
     //Reglas del negocio para RF-001. Registrar Bus
 
@@ -31,4 +30,8 @@ export const registrarBus = async (datosBus)=>{
     //Validar que el número de chasis sea de 17 dígitos exactos
 
     //Fecha de expedición menor o igual a la fecha actual
+    
+    //Si todas las validaciones pasan:
+    const resultado = await registrarBusRepository(datosBus); //llamamos a repository. 
+    return resultado;
 };

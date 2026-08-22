@@ -1,4 +1,4 @@
-import {registrarBus as registrarBusService} from "./bus.service";
+import {registrarBus as registrarBusService} from "./bus.service.js";
 
 export const registrarBus = async (req, res) =>{
     try{

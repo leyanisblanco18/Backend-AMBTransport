@@ -1,5 +1,5 @@
 import express from "express";
-import {registrarBus} from "./bus.controller";
+import {registrarBus} from "./bus.controller.js";
 
 const router = express.Router();
 
